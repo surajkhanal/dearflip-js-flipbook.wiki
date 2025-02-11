@@ -1,2 +1,2 @@
 ## Getting Started
-* [Getting Started](https://github.com/surajkhanal/dearflip-js-flipbook/getting-started)
+* [Files and Template Structure](https://github.com/surajkhanal/dearflip-js-flipbook/wiki/Docs#file-structure--template)
